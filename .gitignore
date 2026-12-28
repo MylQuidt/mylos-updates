@@ -3,6 +3,7 @@
 *.mylupd
 *.mylpkg
 *.mylinfo
+!/channels/stable.mylinfo
 *.img
 *.zip
 __pycache__/

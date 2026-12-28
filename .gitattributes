@@ -1,3 +1,5 @@
 * text=auto eol=lf
 *.mylpkg binary
 *.png binary
+*.mylinfo binary
+*.mylupd binary
