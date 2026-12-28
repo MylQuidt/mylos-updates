@@ -1,0 +1,8 @@
+*.dpapi
+*.mylkey
+*.mylupd
+*.mylpkg
+*.mylinfo
+*.img
+*.zip
+__pycache__/
